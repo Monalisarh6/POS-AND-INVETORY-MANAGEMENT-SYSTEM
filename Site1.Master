@@ -1,0 +1,130 @@
+﻿    <%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site1.master.cs" Inherits="Practice_1.Site1" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title></title>
+
+    <%--bootstrap css--%>
+    <link href="Bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+    <%--datatables css--%>
+    <link href="Datatables/css/dataTables.dataTables.min.css" rel="stylesheet" />
+    <%--fontawesome css--%>
+    <link href="Fontawesome/css/all.css" rel="stylesheet" />
+
+    <%--jquery--%>
+    <script src="Bootstrap/js/jquery-3.3.1.slim.min.js"></script>
+    <%--popper js--%>
+    <script src="Bootstrap/js/popper.min.js"></script>
+    <%--bootstrap js--%>
+    <script src="Bootstrap/js/bootstrap.min.js"></script>
+
+
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body style="background-color: #f0f8ff;">
+    <form id="form1" runat="server">
+        <div>
+            <nav class="navbar navbar-expand-lg navbar-light bg-primary" style="position: fixed; top: 0; width: 100%; z-index: 1000;">
+                
+                <a class="navbar-brand text-white" href="#">
+                    <img src="img/Logo.jpg" width="50" height="50" />
+                    BriteSparx Cafe
+                </a>
+
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+                    aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav mr-auto" >
+                        <li class="nav-item active">
+                            <a class="nav-link text-white" href="Home.aspx">Home</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="About.aspx">About us</a>
+                        </li>
+
+                         <li class="nav-item">
+                            <a class="nav-link text-white" href="Contact.aspx">Contact us</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link text-white" href="Terms.aspx">Terms & Conditions</a>
+                        </li>
+                       
+                    </ul>
+
+                    <ul class="navbar-nav">
+                        <li class="nav-item active">
+                            <asp:LinkButton class="nav-link text-white" ID="Linkbutton1" runat="server" OnClick="LinkButton1_Click"
+                                >Sign Up</asp:LinkButton>
+                        </li>
+
+                        <li class="nav-item active">
+                             <asp:LinkButton class="nav-link text-white" ID="Linkbutton2" runat="server"  OnClick="LinkButton2_Click"
+                                >Login</asp:LinkButton>
+                        </li>
+
+                        <li class="nav-item active">
+                            <asp:LinkButton class="nav-link text-white" ID="Linkbutton4" runat="server" Visible="False"
+                                >Hello User</asp:LinkButton>
+                        </li>                   
+
+                         <li class="nav-item active">
+                            <asp:LinkButton class="nav-link text-white" ID="Linkbutton6" runat="server" Visible="False" OnClick="Linkbutton6_Click"
+                                >Catalog</asp:LinkButton>
+                        </li>
+
+                        <li class="nav-item active">
+                            <asp:LinkButton class="nav-link text-white" ID="Linkbutton7" runat="server" Visible="False" OnClick="Linkbutton7_Click"
+                                >Profile</asp:LinkButton>
+                        </li>
+
+                        <li class="nav-item active">
+                            <asp:LinkButton class="nav-link text-white" ID="DashBoard" runat="server" Visible="False" OnClick="DashBoard_Click" 
+                                >DashBoard</asp:LinkButton>
+                        </li>
+
+                        <li class="nav-item active">
+                            <asp:LinkButton class="nav-link text-white" ID="Linkbutton5" runat="server" Visible="False" OnClick="Linkbutton5_Click"
+                                >Cart</asp:LinkButton>
+                        </li>
+
+                        <li class="nav-item active">
+                            <asp:LinkButton class="nav-link text-white" ID="Linkbutton3" runat="server" Visible="False" OnClick="Linkbutton3_Click"
+                                >Logout</asp:LinkButton>
+                        </li>   
+                        
+                        
+                    </ul>
+
+                </div>
+
+            </nav>
+        </div>
+
+        <%--Main Content Placeholder--%>
+        <div style="margin-top: 80px;"> <%-- Added margin to prevent content from being hidden behind navbar --%>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+        <%--Main Content Placeholder--%>
+
+        <footer>
+            <div id="footer1" class="container-fluid">
+                <div class="row">
+                    <div class="col-xs-12 col-sm-12 col-md-12 text-center">
+                        <p>&copy All right Reversed. <a class="footerlinks" href="Home.aspx" target="_blank" >Brite Sparx Cafe</a></p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    </form>
+</body>
+</html>

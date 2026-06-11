@@ -1,0 +1,103 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site2.master.cs" Inherits="Practice_1.Site2" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title>DashBoard Page</title>
+
+
+    <%--bootstrap css--%>
+    <link href="Bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+    <%--datatables css--%>
+    <link href="Datatables/css/dataTables.dataTables.min.css" rel="stylesheet" />
+    <%--fontawesome css--%>
+    <link href="Fontawesome/css/all.css" rel="stylesheet" />
+
+    <%--jquery--%>
+    <script src="Bootstrap/js/jquery-3.3.1.slim.min.js"></script>
+    <%--popper js--%>
+    <script src="Bootstrap/js/popper.min.js"></script>
+    <%--bootstrap js--%>
+    <script src="Bootstrap/js/bootstrap.min.js"></script>
+
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+
+        <div>
+            <nav class="navbar navbar-expand-lg navbar-light bg-primary" style="position: fixed; top: 0; width: 100%; z-index: 1000;">
+                
+                <a class="navbar-brand text-white" href="Home.aspx">
+                    <img src="img/Logo.jpg" width="50" height="50" />
+                    Home
+                </a>
+
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+                    aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+    <ul class="navbar-nav mr-auto">
+        <li class="nav-item active">
+            <a class="nav-link text-white" href="Dashboard.aspx">Dashboard</a>
+        </li>
+        
+        <!-- Sales Report Dropdown Menu -->
+        <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle text-white" href="#" id="salesReportDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                Sales Report
+            </a>
+            <div class="dropdown-menu" aria-labelledby="salesReportDropdown">
+                <a class="dropdown-item" href="SalesReportPage.aspx">Simple Sales Report</a>
+                <a class="dropdown-item" href="DetailedSalesReportPage.aspx">Detailed Sales Report</a>
+            </div>
+        </li>
+        
+        <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle text-white" href="#" id="ProductReportDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                Inventory Report
+            </a>
+            <div class="dropdown-menu" aria-labelledby="ProductReportDropdown">
+                <a class="dropdown-item" href="ProductReportPage.aspx">Individual Product Report</a>
+                <a class="dropdown-item" href="CatalogueReportPage.aspx">Catalogue Report</a>
+                <a class="dropdown-item" href="CatalogueBelowThresholdPage.aspx">Catalogue Below Threshold Report</a>
+            </div>
+        </li>
+
+
+        <li class="nav-item active">
+            <a class="nav-link text-white" href="EmployeeReportPage.aspx">Employee Report</a>
+        </li>
+
+        <li class="nav-item active">
+            <a class="nav-link text-white" href="CustomerReportPage.aspx">Customer Report</a>
+        </li>
+
+        <li class="nav-item active">
+            <a class="nav-link text-white" href="InventoryManagement.aspx">Inventory Management</a>
+        </li>
+    </ul>
+</div>
+
+
+
+            </nav>
+        </div>
+
+
+
+
+        <div>
+
+
+            
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+    </form>
+</body>
+</html>
